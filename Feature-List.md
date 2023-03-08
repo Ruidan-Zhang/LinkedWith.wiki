@@ -17,11 +17,11 @@ LinkedWith, a clone of LinkedIn, is a website for users to build connection betw
 * Logged in users can edit his/her own comments.
 * Logged in users can delete his/her own comments.
 
-### **4. Profiles**
-* Users can view profiles.
-* Logged in users can create profiles.
-* Logged in users can edit his/her own profile.
-* Logged in users can delete his/her own profile.
+### **4. Messages**
+* Logged in users can view messages.
+* Logged in users can send send direct messages to other users.
+* Logged in users can receive messages from other users.
+* Logged in users can edit their own messages.
 
 ### **5. Likes**
 * Users can view likes.
