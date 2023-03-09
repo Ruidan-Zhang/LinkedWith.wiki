@@ -31,6 +31,5 @@ LinkedWith, a clone of LinkedIn, is a website for users to build connection betw
 ### **Bonus 1. Search**
 * Users can search for other users and view their profiles.
 
-### **Bonus 2. Follow**
-* Logged in users can follow other users.
-* Logged in users can un-follow other users.
+### **Bonus 2. AWS**
+* AWS will be used for users to upload photos.
