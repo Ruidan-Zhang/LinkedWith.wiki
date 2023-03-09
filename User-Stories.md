@@ -32,7 +32,7 @@
       * So that I can easily log out to keep my information secure.
 
 # Posts
-* As a logged user, I would like to view posts made from people that I followed.
+* As a logged user, I would like to view posts.
   * When I'm on the `/feed` page:
     * I can view posts.
     * I can create posts.
