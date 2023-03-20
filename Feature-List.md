@@ -19,7 +19,7 @@ LinkedWith, a clone of LinkedIn, is a website for users to build connection betw
 
 ### **4. Profiles**
 * Logged in users can view his/her own profile and other users' profiles.
-* Logged in users can send create his/her own profile including education, work experience, and skills.
+* Logged in users can create his/her own profile including educations, work experiences, and skills.
 * Logged in users can edit his/her own profile.
 * Logged in users can delete his/her own profile.
 
